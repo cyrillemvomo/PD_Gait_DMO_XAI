@@ -59,7 +59,7 @@ The resulting statistical brain map is publicly available on NeuroVault:
 
 ### 📈 Attractor Complexity Index (ACI)
 
-The computation of nonlinear gait complexity metrics relies on established implementations:
+The computation of ACI relies on established implementations:
 
 * Rosenstein algorithm implementation
   [https://github.com/SjoerdBruijn/LocalDynamicStability](https://github.com/SjoerdBruijn/LocalDynamicStability)
@@ -67,20 +67,17 @@ The computation of nonlinear gait complexity metrics relies on established imple
 * Global False Nearest Neighbours and Average Mutual Information methods
   [https://github.com/danm0nster/mdembedding](https://github.com/danm0nster/mdembedding)
 
-These methods were used to estimate embedding parameters and compute local dynamic stability metrics from lower-back inertial sensor signals.
 
 ---
 
 ### 🤖 Convolutional Neural Networks (CNNs)
 
-Deep convolutional neural networks were used to model the relationship between digital mobility outcomes and clinical motor severity.
-
 Key details:
 
 * Due to the large number of trained models (Leave-One-Subject-Out cross-validation combined with nested 4-fold cross-validation), trained weights are not included.
-* Full training and evaluation code is provided.
+* Model architecture is provided.
 
-Training code:
+Model:
 
 👉 [Code.py](https://github.com/cyrillemvomo/PD_Gait_DMO_XAI/blob/main/Code.py)
 
@@ -117,7 +114,7 @@ Contact:
 
 ### 🏠 Home Cohort
 
-All home monitoring cohort data are publicly available and can be accessed through the references provided in the manuscript.
+All home cohort data are publicly available and can be accessed through the references provided in the manuscript.
 
 ---
 
@@ -128,8 +125,8 @@ If you use this repository or its components, please cite:
 ```bibtex
 @article{mvomo2026gait,
   title={Gait-Related Digital Mobility Outcomes in Parkinson’s Disease: New Insights into Convergent Validity?},
-  author={Mvomo, Cyrille E. and Bedime, Jordan and Leibovich, Dahlia and Guedes, Clara and Potvin-Desrochers, Alexandra and Dixon, Philip C. and Awai Easthope, Claudio and Paquette, Caroline},
-  journal={arXiv preprint arXiv:XXXX.XXXXX},
+  author={Mvomo, Cyrille E. and Bedime, Jordan and Leibovich, Dahlia and Guedes, Clara and Potvin-Desrochers, Alexandra and Dixon, Philippe C. and Awai Easthope, Chris and Paquette, Caroline},
+  journal={MedrXiv preprint MedrXiv:XXXX.XXXXX},
   year={2026}
 }
 ```
@@ -141,8 +138,8 @@ If you use this repository or its components, please cite:
 This project is part of an ongoing collaboration between:
 
 * **Dr. Caroline Paquette** — Human Brain Control of Locomotion Laboratory, McGill University
-* **Dr. Claudio Awai Easthope** — Data Analytics and Rehabilitation Technology Group, Lake Lucerne Institute
-* **Dr. Philip C. Dixon** — MOTION Laboratory, McGill University
+* **Dr. Chris Easthope Awai** — Data Analytics and Rehabilitation Technology, Lake Lucerne Institute
+* **Dr. Philippe C. Dixon** — MOTION Laboratory, McGill University
 * **Dr. Alexandra Potvin-Desrochers** — CISSS de l’Outaouais and Université du Québec en Outaouais
 
 ---
