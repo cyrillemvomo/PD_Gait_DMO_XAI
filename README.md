@@ -9,6 +9,10 @@ This repository contains the resources required to reproduce the analyses and re
 
 ---
 
+![Project Illustration](Git.jpg)
+
+---
+
 ## 🔍 Overview
 
 This repository provides the computational framework used in the study to:
