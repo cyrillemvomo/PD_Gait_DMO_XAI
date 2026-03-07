@@ -1,6 +1,4 @@
-# PD_Gait_DMO_XAI
-
-# 🚶‍♂️ Codes for the paper "Gait-Related Digital Mobility Outcomes in Parkinson’s Disease: New Insights into Convergent Validity?"
+# 🚶‍♂️"Gait-Related Digital Mobility Outcomes in Parkinson’s Disease: New Insights into Convergent Validity?"
 
 This repository contains the resources required to reproduce the analyses and results presented in the paper:
 
@@ -13,16 +11,12 @@ This repository contains the resources required to reproduce the analyses and re
 
 ## 🔍 Overview
 
-Digital mobility outcomes (DMOs) derived from wearable sensors hold promise for monitoring mobility impairments in Parkinson’s disease. However, regulatory and clinical adoption requires demonstrating **convergent validity** between candidate digital biomarkers and clinically meaningful outcomes.
-
 This repository provides the computational framework used in the study to:
 
-* 🧠 Identify Parkinson’s disease–related neural mechanisms of gait using task-based PET imaging.
-* 📊 Quantify gait complexity using nonlinear dynamics metrics derived from wearable sensors.
-* 🤖 Train deep learning models linking digital mobility outcomes with clinical motor severity.
-* 🔗 Investigate how disease-related neural mechanisms influence the convergence between digital mobility outcomes and clinical scales.
-
-Together, these resources enable reproduction of the analytical pipeline used to investigate **mechanistic validation of gait-related digital biomarkers**.
+* 🧠 Characterize PD dysfunction during gait.
+* 📊 Calculate ACI.
+* 🤖 Train deep learning models.
+* 🔗 Investigate how disease-related neural mechanisms influence clinical convergence using Tracing Gradient Descent (TracIn).
 
 ---
 
@@ -97,6 +91,14 @@ Additional training details:
 
 ---
 
+#### ⤴️ TracIn
+
+TracIn implementation used in this project:
+
+* https://github.com/frederick0329/TracIn/tree/master
+
+---
+
 ## 🗄️ Data Availability
 
 ### 🧪 Laboratory Cohort
@@ -115,35 +117,16 @@ All home monitoring cohort data are publicly available and can be accessed throu
 
 ---
 
-## 🔁 Reproducing the Study
-
-The full analysis pipeline consists of three major stages:
-
-1. 🧠 **Neuroimaging analysis**
-   Identification of Parkinson’s disease–related neural networks using OrT-CVA applied to task-based PET imaging.
-
-2. 📡 **Wearable signal processing**
-   Extraction of nonlinear gait metrics from lower-back inertial sensor recordings and computation of the Attractor Complexity Index.
-
-3. 🤖 **Machine learning modelling**
-   Training and evaluation of deep convolutional neural networks linking gait-derived digital mobility outcomes to clinical motor severity.
-
-Detailed steps for each stage are provided in the repository code and associated documentation.
-
----
-
 ## 📚 Citation
 
 If you use this repository or its components, please cite the associated work:
 
 ```bibtex
-@inproceedings{mvomo2025monitoring,
-  title={Monitoring Parkinson’s Disease In-the-Wild},
-  author={Mvomo, C. E. and Bedime, J. and Perfetto, S. and Leibovich, D. and Guedes, C. and Potvin-Desrochers, A. and Dixon, P. C. and Awai Easthope, C. and Paquette, C.},
-  booktitle={Proceedings of the 2025 IEEE EMBS International Conference on Biomedical and Health Informatics (BHI’25)},
-  pages={1--7},
-  year={2025},
-  organization={IEEE}
+@article{mvomo2026gait,
+  title={Gait-Related Digital Mobility Outcomes in Parkinson’s Disease: New Insights into Convergent Validity?},
+  author={Mvomo, Cyrille E. and Bedime, Jordan and Leibovich, Dahlia and Guedes, Clara and Potvin-Desrochers, Alexandra and Dixon, Philip C. and Awai Easthope, Claudio and Paquette, Caroline},
+  journal={arXiv preprint arXiv:XXXX.XXXXX},
+  year={2026}
 }
 ```
 
@@ -162,7 +145,7 @@ This project is part of an ongoing collaboration between:
 
 ## ⚖️ License
 
-This repository is provided for research and academic use. Please ensure that all external toolboxes and datasets are used in accordance with their respective licenses.
+This repository is provided for research and academic use.
 
 ---
 
@@ -171,5 +154,5 @@ This repository is provided for research and academic use. Please ensure that al
 For questions related to the code, methods, or data access:
 
 **Cyrille E. Mvomo**
-McGill University
+McGill University & Lake Lucerne Institute
 📧 [cyrille.mvomo@mail.mcgill.ca](mailto:cyrille.mvomo@mail.mcgill.ca)
