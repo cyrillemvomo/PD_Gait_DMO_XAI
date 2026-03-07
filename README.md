@@ -20,16 +20,6 @@ This repository provides the computational framework used in the study to:
 
 ---
 
-## 📂 Repository Structure
-
-The main files of the repository are located in the root directory:
-
-* [OrT_CVA.mat](https://github.com/cyrillemvomo/PD_Gait_DMO_XAI/blob/main/OrT_CVA.mat)
-* [Code.py](https://github.com/cyrillemvomo/PD_Gait_DMO_XAI/blob/main/Code.py)
-* [TuningProcedure.md](https://github.com/cyrillemvomo/PD_Gait_DMO_XAI/blob/main/TuningProcedure.md)
-
----
-
 ## 💻 Code
 
 ### 🧠 Ordinal Trend Canonical Variate Analysis (OrT-CVA)
