@@ -13,7 +13,7 @@ This repository contains the resources required to reproduce the analyses and re
 
 This repository provides the computational framework used in the study to:
 
-* 🧠 Characterize Parkinson's disease dysfunction during gait.
+* 🧠 Characterize Parkinson's disease motor network dysfunction during gait.
 * 📊 Calculate the Attractor Complexity Index (ACI).
 * 🤖 Train deep learning models linking digital mobility outcomes to clinical severity.
 * 🔗 Investigate how disease-related neural mechanisms influence clinical convergence using Tracing Gradient Descent (TracIn).
