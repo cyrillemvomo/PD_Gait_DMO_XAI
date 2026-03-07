@@ -75,9 +75,8 @@ Hyperparameter search space and tuning details:
 
 👉 [TuningProcedure.md](https://github.com/cyrillemvomo/PD_Gait_DMO_XAI/blob/main/TuningProcedure.md)
 
-Additional training details:
+Additional details:
 
-* 🔁 Hyperparameters were optimized through nested cross-validation.
 * ⚖️ Class weighting was applied during training when deemed beneficial by the nested cross-validation pipeline.
 
 ---
