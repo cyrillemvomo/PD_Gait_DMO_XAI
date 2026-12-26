@@ -1,9 +1,9 @@
-# 🚶‍♂️ Gait-Related Digital Mobility Outcomes in Parkinson’s Disease: New Insights into Convergent Validity?
+# 🚶‍♂️ Gait-Related Digital Mobility Outcomes in Parkinson’s Disease: New Insights on Sensitivity to Motor Severity?
 
 This repository contains the resources required to reproduce the analyses and results presented in the paper:
 
 **Mvomo, C. E., Bedime, J., Leibovich, D., Guedes, C., Potvin-Desrochers, A., Dixon, P. C., Awai Easthope, C., & Paquette, C. (2026).**
-*Gait-Related Digital Mobility Outcomes in Parkinson’s Disease: New Insights into Convergent Validity?*
+*Gait-Related Digital Mobility Outcomes in Parkinson’s Disease: New Insights on Sensitivity to Motor Severity?*
 
 📖 **If you use any material from this repository, please cite the work above.**
 
