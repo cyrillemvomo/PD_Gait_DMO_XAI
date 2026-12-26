@@ -117,7 +117,7 @@ If you use this repository or its components, please cite:
 
 ```bibtex
 @article{mvomo2026gait,
-  title={Gait-Related Digital Mobility Outcomes in Parkinson’s Disease: New Insights into Convergent Validity?},
+  title={Gait-Related Digital Mobility Outcomes in Parkinson’s Disease: New Insights on Sensitivity to Motor Severity?},
   author={Mvomo, Cyrille E. and Bedime, Jordan and Leibovich, Dahlia and Guedes, Clara and Potvin-Desrochers, Alexandra and Dixon, Philippe C. and Awai Easthope, Chris and Paquette, Caroline},
   journal={MedrXiv preprint MedrXiv:XXXX.XXXXX},
   year={2026}
